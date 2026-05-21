@@ -179,7 +179,7 @@ export default function AREnterprisesWebsite() {
               <p><strong>Mobile:</strong> 7743906761 / 8668807995</p>
               <p><strong>Email:</strong> arenterprise.manpower@gmail.com</p>
               <p>
-                <strong>Address:</strong> Shop No. 12, Yashoda Shopping Center,
+                <strong>Address:</strong> Shop No. 112, Yashoda Shopping Center,
                 Navapur Road, Opp. KT Vision, Boisar East, Palghar, Maharashtra – 401501
               </p>
             </div>
